@@ -1,41 +1,35 @@
-Consumer Complaints Topic Modeling
+📝 Consumer Complaints Topic Modeling
 
-This project explores consumer complaint narratives using Natural Language Processing (NLP) techniques. The goal is to extract meaningful topics from text data that can help identify common themes in consumer grievances.
+This project analyzes consumer complaint narratives using Natural Language Processing (NLP).
+The goal is to uncover hidden themes in the data through topic modeling.
 
-Steps Covered
+🚀 Project Workflow
 
-Load Data – Import the CFPB consumer complaints dataset.
+1️⃣ Load Data – Import the CFPB complaints dataset
+2️⃣ Preprocessing – Clean text (lowercase, remove stopwords, punctuation, etc.)
+3️⃣ Vectorization – Represent text using:
 
-Preprocessing – Clean and prepare text (remove stopwords, punctuation, lowercase).
+🔹 Count Vectorizer
 
-Vectorization – Represent text using:
+🔹 TF-IDF Vectorizer
+4️⃣ Topic Extraction – Discover themes with:
 
-Count Vectorization
+🔹 Latent Dirichlet Allocation (LDA)
 
-TF-IDF Vectorization
+🔹 Non-Negative Matrix Factorization (NMF)
+5️⃣ Evaluation – Compare models using Coherence Score
+6️⃣ Visualization – Show word importance and top terms per topic
 
-Topic Extraction – Apply:
+🛠️ Tech Stack
 
-Latent Dirichlet Allocation (LDA)
+Python 🐍
 
-Non-Negative Matrix Factorization (NMF)
+Pandas / NumPy – data handling
 
-Evaluation – Compare models using Coherence Score.
+Scikit-learn – vectorization + NMF
 
-Visualization – Display top words and word importance per topic.
+Gensim – LDA + coherence evaluation
 
-Tools Used
+Matplotlib / Seaborn – visualization
 
-Python (pandas, numpy, matplotlib, seaborn)
-
-scikit-learn (CountVectorizer, TfidfVectorizer, NMF)
-
-gensim (LDA, CoherenceModel)
-
-How to Run
-
-Open the .ipynb notebook.
-
-Run cells step by step (start with preprocessing).
-
-Adjust number of topics as needed.
+📂 Project Structure
